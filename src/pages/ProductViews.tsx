@@ -57,7 +57,7 @@ export default function ProductViews() {
 
       {error && <p className="text-center text-red-500">{error}</p>}
 
-      {products.length === 0 && !loading && !error && (
+      {products?.length === 0 && !loading && !error && (
         <p className="text-center text-gray-600">Tidak ada produk</p>
       )}
 
