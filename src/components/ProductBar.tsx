@@ -19,7 +19,7 @@ export default function ProductBar({ isGrid, onClick }: ProductBarProps) {
           "
             onClick={onClick}
           >
-            <img src={gridIcon} alt="Grid view" className="w-5 h-5" />
+            <img src={listIcon} alt="Grid view" className="w-5 h-5" />
           </button>
         ) : (
           <button
@@ -29,7 +29,7 @@ export default function ProductBar({ isGrid, onClick }: ProductBarProps) {
           "
             onClick={onClick}
           >
-            <img src={listIcon} alt="List view" className="w-5 h-5" />
+            <img src={gridIcon} alt="List view" className="w-5 h-5" />
           </button>
         )}
       </div>
